@@ -1,0 +1,15 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+logs/
+diagnostico_*.xlsx
+diagnostico_*.csv
+retorno_importacao_metas_*.xlsx
+retorno_importacao_metas_*.csv
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
